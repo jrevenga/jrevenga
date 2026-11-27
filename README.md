@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Jorge 👋
+# Jorge Revenga
 
 ### Technology Consultant · Software & AI Engineering
 
