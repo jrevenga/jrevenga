@@ -1,19 +1,47 @@
-# Jorge Revenga
+<div align="center">
 
-**Technology Consultant · Software & AI Engineering**
+# Hi, I'm Jorge 👋
 
-I help teams decide what to build and build it with them. My work spans software engineering, AI agents, API integrations, and workflow automation.
+### Technology Consultant · Software & AI Engineering
 
-## What I do
+I help teams decide what to build and build it with them.
 
-- **Technology consulting.** Help teams define the problem, weigh technical trade-offs, and decide what to build.
-- **Software engineering.** Build backend services, APIs, SDKs, and integrations for enterprise workflows.
-- **AI engineering.** Build agents and MCP servers that connect language models to business applications, and automate workflows in Python.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-jrevenga-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jrevenga)
+![Location](https://img.shields.io/badge/Madrid,_Spain-1f2937?style=for-the-badge&logo=googlemaps&logoColor=white)
 
-## Tools I work with
+</div>
 
-Python, FastAPI, Pydantic, Docker, GitHub Actions, and Linux.
+---
 
-## How I work
+## 🧭 What I do
 
-I start by understanding the problem, make design decisions explicit, and review AI-generated work before it ships.
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>💡 Consulting</h3>
+      Define the problem, weigh the technical trade-offs, and decide what is worth building.
+    </td>
+    <td width="33%" valign="top">
+      <h3>🛠️ Software</h3>
+      Backend services, APIs, SDKs, and integrations for enterprise workflows.
+    </td>
+    <td width="33%" valign="top">
+      <h3>🤖 AI</h3>
+      Agents and MCP servers that connect language models to business applications, plus workflow automation.
+    </td>
+  </tr>
+</table>
+
+## 🧰 Tools I work with
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![MCP](https://img.shields.io/badge/MCP-191919?style=flat-square&logo=anthropic&logoColor=white)
+
+## 🧠 How I work
+
+> **Understand the problem first.** Make design decisions explicit. Review AI-generated work before it ships.
