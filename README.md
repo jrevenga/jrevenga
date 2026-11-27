@@ -1,8 +1,6 @@
 <div align="center">
 
-# Jorge Revenga
-
-### Technology Consultant · Software & AI Engineering
+## Technology Consultant · Software & AI Engineering
 
 I help teams decide what to build and build it with them.
 
